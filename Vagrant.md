@@ -11,4 +11,4 @@ Once its installed, cd to the repo folder and run `vagrant up` in your terminal.
 
 Note that the repo folder is now shared between the VM and the host, so you can edit the files as normal, and the host will pick up on those changes. nodemon comes in handy here, as do grunt watch tasks (and we install both by default in the VM for you)
 
-If you have any questions, Vagrant has (great documentation)[https://docs.vagrantup.com/v2/]. Otherwise, hop on (IRC)[irc://irc.codevine.io] and ask in #codevine
+If you have any questions, Vagrant has [great documentation](https://docs.vagrantup.com/v2/). Otherwise, hop on [#codevine on Freenode](irc://chat.freenode.net/#codevine) and ask there.
